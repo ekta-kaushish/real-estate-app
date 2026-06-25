@@ -1,0 +1,35 @@
+# Node dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Next.js build output
+frontend/.next/
+frontend/out/
+frontend/build/
+
+# NestJS build output
+backend/dist/
+backend/build/
+
+# Local uploads and public storage
+backend/public/uploads/
+
+# Environment configurations
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# IDEs and Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
